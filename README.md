@@ -1,3 +1,7 @@
+This repository contains the source code and trained models useful for Black blood magnetic resonance angiography segmentation.  There are two modules, the first is a denoising module run before the segmentation module.  There are also instructions for the group based analysis including registration codes using Python and ANTs software.  
+
+
+
 # BB_MRI_DL_Vessel_Segmentation
 basic instructions for inference 
 1.) Make sure to follow the nnUNetv_1 instruction and to install it on your system 
